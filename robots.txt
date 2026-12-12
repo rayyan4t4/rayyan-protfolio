@@ -35,6 +35,16 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+# Meta AI crawlers (Meta AI answers + link previews in Meta apps)
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
 # Everyone else
 User-agent: *
 Allow: /

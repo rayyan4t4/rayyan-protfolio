@@ -26,12 +26,13 @@ People usually find this site by searching: Rayyan Khan portfolio, Rayyan AI eng
 - Specialties: machine learning, deep learning, computer vision, natural language processing, large language models, retrieval-augmented generation, speech enhancement, PyTorch, FastAPI.
 - Location: Mardan, Khyber Pakhtunkhwa, Pakistan.
 - Contact: contact@rayyankhan.online
+- Currently: leads a 50-intern machine learning team at ITSimplera Solutions, building a movie recommender system from research papers; final-year BS Computer Science student at UET Mardan, graduating in 2027.
 
 ## Profiles
 
 - GitHub: https://github.com/rayyan4t4
 - LinkedIn: https://www.linkedin.com/in/rayyanstein
 - Instagram: https://www.instagram.com/rayyankhan.ai
-- YouTube: https://www.youtube.com/@Rayyan4t4
+- YouTube: https://www.youtube.com/@AlldramaSummaries
 - DEV: https://dev.to/rayyan4t4
 - Google Developer Profile: https://g.dev/rayyankhanai
